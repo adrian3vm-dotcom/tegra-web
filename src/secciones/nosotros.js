@@ -1,4 +1,4 @@
-import fondoNosotros from '../assets/nosotros/nosotros.png'
+import fondoNosotros from '../assets/nosotros/nosotros.webp'
 
 export const nosotros = () => {
   return `

@@ -1,5 +1,5 @@
 
-import heroImagen from "../assets/hero/hero.png";
+import heroImagen from "../assets/hero/hero.webp";
 
 export const hero = () => {
   return `

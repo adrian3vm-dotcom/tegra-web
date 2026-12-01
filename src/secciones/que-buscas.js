@@ -1,5 +1,5 @@
 
-import fondoQueBuscas from '../assets/que-buscas/que-buscas.png'
+import fondoQueBuscas from '../assets/que-buscas/que-buscas.webp'
 
 export const queBuscas = () => {
   return `
