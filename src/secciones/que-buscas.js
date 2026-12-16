@@ -24,10 +24,9 @@ export const queBuscas = () => {
           </h2>
 
           <p>
-            Cuéntanos qué quieres lograr.
-            En TEGRA comenzamos por entender
-            tus objetivos para encontrar
-            la estrategia adecuada.
+            Compártenos tus necesidades 
+            y te ayudaremos a identificar
+            los siguientes pasos.
           </p>
 
         </div>

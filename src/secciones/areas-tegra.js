@@ -3,41 +3,66 @@ export const areasTegra = () => {
 
   const areas = [
     {
-      nombre: "Comercial",
-      descripcion: "Analizamos el mercado, la demanda y el potencial comercial de cada oportunidad inmobiliaria."
+      nombre: 'Arquitectura y Diseño',
+      descripcion: `
+        Exploramos las posibilidades de uso,
+        distribución y aprovechamiento
+        de cada terreno, considerando
+        las necesidades del proyecto.
+      `
     },
     {
-      nombre: "Arquitectónica",
-      descripcion: "Exploramos las posibilidades de uso, diseño y aprovechamiento de los espacios."
+      nombre: 'Ingeniería y Factibilidad',
+      descripcion: `
+        Consideramos las condiciones físicas,
+        los accesos, la infraestructura
+        disponible y los requerimientos
+        técnicos preliminares de cada ubicación.
+      `
     },
     {
-      nombre: "Técnica",
-      descripcion: "Evaluamos las condiciones físicas y la viabilidad técnica de los proyectos inmobiliarios."
+      nombre: 'Costos y Presupuestos',
+      descripcion: `
+        Incorporamos criterios de costo
+        para comprender cómo las condiciones
+        de un terreno pueden influir
+        en la inversión del proyecto.
+      `
     },
     {
-      nombre: "Legal",
-      descripcion: "Consideramos los aspectos jurídicos y normativos relevantes para cada operación o proyecto."
+      nombre: 'Gestión y Coordinación',
+      descripcion: `
+        Podemos coordinar la revisión
+        de aspectos normativos, permisos
+        y procesos relacionados con
+        la adquisición o desarrollo,
+        según el alcance contratado.
+      `
     }
-  ];
+  ]
 
   return `
 
-    <section class="areas-tegra" id="areas">
+    <section
+      class="areas-tegra"
+      id="areas"
+    >
 
       <div class="areas-tegra__contenedor">
 
         <div class="areas-tegra__encabezado">
 
           <h2>
-            Una visión integral
+            Respaldo técnico
             <br>
-            de cada oportunidad.
+            desde la primera decisión.
           </h2>
 
           <p>
-            Cuatro especialidades que nos permiten
-            analizar cada proyecto desde distintas
-            perspectivas.
+            Integramos análisis inmobiliario
+            con capacidades técnicas de Grupo Valey
+            para evaluar las necesidades de
+            cada proyecto desde sus primeras etapas.
           </p>
 
         </div>
@@ -46,7 +71,10 @@ export const areasTegra = () => {
 
           ${areas.map(area => `
 
-            <details class="areas-tegra__item" name="especialidad">
+            <details
+              class="areas-tegra__item"
+              name="especialidad"
+            >
 
               <summary class="areas-tegra__pregunta">
 
@@ -63,7 +91,9 @@ export const areasTegra = () => {
 
               <div class="areas-tegra__respuesta">
 
-                <p>${area.descripcion}</p>
+                <p>
+                  ${area.descripcion}
+                </p>
 
               </div>
 
@@ -77,5 +107,5 @@ export const areasTegra = () => {
 
     </section>
 
-  `;
-};
+  `
+}

@@ -41,7 +41,7 @@ export const encabezado = () => {
           </a>
 
           <a href="#como-podemos-ayudarte">
-            Servicios
+            Especialidades
           </a>
 
           <a href="#nosotros">

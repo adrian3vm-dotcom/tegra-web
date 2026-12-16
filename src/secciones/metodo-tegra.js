@@ -11,6 +11,7 @@ export const metodoTegra = () => {
         <div class="metodo-tegra__izquierda">
 
           <h2 class="metodo-tegra__titulo">
+
             <span>El método</span>
 
             <img
@@ -19,37 +20,54 @@ export const metodoTegra = () => {
               class="metodo-tegra__nombre notranslate"
               translate="no"
             >
+
           </h2>
 
           <p>
-            Cada decisión tiene una estrategia.
+            La ubicación correcta comienza
+            con una estrategia.
           </p>
 
           <div class="metodo-tegra__pasos">
 
             <div class="metodo-tegra__paso">
+
               <span class="notranslate" translate="no">T</span>
-              <p>Trazamos tu objetivo</p>
+
+              <p>Trazamos tus objetivos</p>
+
             </div>
 
             <div class="metodo-tegra__paso">
+
               <span class="notranslate" translate="no">E</span>
-              <p>Evaluamos las oportunidades</p>
+
+              <p>Evaluamos el entorno</p>
+
             </div>
 
             <div class="metodo-tegra__paso">
+
               <span class="notranslate" translate="no">G</span>
-              <p>Gestionamos las alternativas</p>
+
+              <p>Gestionamos alternativas</p>
+
             </div>
 
             <div class="metodo-tegra__paso">
+
               <span class="notranslate" translate="no">R</span>
-              <p>Refinamos la estrategia</p>
+
+              <p>Revisamos la viabilidad</p>
+
             </div>
 
             <div class="metodo-tegra__paso">
+
               <span class="notranslate" translate="no">A</span>
-              <p>Aterrizamos la decisión</p>
+
+              <p>Acompañamos tu decisión</p>
+
             </div>
 
           </div>

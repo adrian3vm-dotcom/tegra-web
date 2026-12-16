@@ -1,5 +1,46 @@
 
 export const separador02 = () => {
+
+  const especialidades = [
+    {
+      nombre: 'Comercial y Retail',
+      descripcion: `
+        Identificamos y evaluamos ubicaciones
+        para cadenas comerciales, franquicias,
+        restaurantes y empresas de servicios
+        que buscan establecerse o expandirse.
+      `
+    },
+    {
+      nombre: 'Industrial y Logística',
+      descripcion: `
+        Analizamos alternativas de ubicación
+        para instalaciones industriales,
+        almacenes y centros de distribución,
+        considerando conectividad,
+        infraestructura y operación.
+      `
+    },
+    {
+      nombre: 'Desarrollo e Inversión',
+      descripcion: `
+        Evaluamos terrenos y oportunidades
+        inmobiliarias para identificar
+        su vocación, restricciones y
+        potencial de aprovechamiento.
+      `
+    },
+    {
+      nombre: 'Selección Residencial',
+      descripcion: `
+        Acompañamos la búsqueda y evaluación
+        de terrenos para construir una vivienda,
+        considerando ubicación, dimensiones,
+        presupuesto y características del proyecto.
+      `
+    }
+  ]
+
   return `
 
     <section
@@ -12,200 +53,86 @@ export const separador02 = () => {
         <div class="separador02__encabezado">
 
           <h2>
-            ¿Cómo podemos ayudarte?
+            Nuestras especialidades.
           </h2>
 
           <p>
-            Cada proyecto comienza con un objetivo.
-            Identificamos oportunidades y desarrollamos
-            estrategias de acuerdo con tus necesidades.
+            Cada proyecto tiene necesidades distintas.
+            Identificamos y evaluamos ubicaciones
+            de acuerdo con su uso, características
+            y objetivos de desarrollo.
           </p>
 
         </div>
 
-        <!-- =========================================
-             COMPUTADORA - CUATRO COLUMNAS
-        ========================================= -->
+        <!-- COMPUTADORA -->
 
         <div class="separador02__grid">
 
-          <div class="separador02__item">
+          ${especialidades.map(item => `
 
-            <h3>Comprar</h3>
+            <div class="separador02__item">
 
-            <p>
-              Te ayudamos a identificar propiedades
-              que respondan a tus necesidades,
-              considerando su ubicación, potencial
-              y valor a largo plazo.
-            </p>
+              <h3>
+                ${item.nombre}
+              </h3>
 
-            <a class="separador02__enlace" href="#contacto">
-              Hablemos de tu proyecto
-              <span aria-hidden="true">↗</span>
-            </a>
+              <p>
+                ${item.descripcion}
+              </p>
 
-          </div>
+              <a
+                class="separador02__enlace"
+                href="#contacto"
+              >
+                Hablemos de tu proyecto
+                <span aria-hidden="true">↗</span>
+              </a>
 
-          <div class="separador02__item">
+            </div>
 
-            <h3>Invertir</h3>
-
-            <p>
-              Analizamos oportunidades inmobiliarias
-              considerando su viabilidad, potencial
-              de crecimiento y objetivos de inversión.
-            </p>
-
-            <a class="separador02__enlace" href="#contacto">
-              Hablemos de tu proyecto
-              <span aria-hidden="true">↗</span>
-            </a>
-
-          </div>
-
-          <div class="separador02__item">
-
-            <h3>Desarrollar</h3>
-
-            <p>
-              Evaluamos terrenos y proyectos para
-              identificar su mejor aprovechamiento,
-              integrando perspectivas comerciales,
-              arquitectónicas y técnicas.
-            </p>
-
-            <a class="separador02__enlace" href="#contacto">
-              Hablemos de tu proyecto
-              <span aria-hidden="true">↗</span>
-            </a>
-
-          </div>
-
-          <div class="separador02__item">
-
-            <h3>Tengo una propiedad</h3>
-
-            <p>
-              Estudiamos el potencial de tu inmueble
-              para identificar alternativas de
-              comercialización, inversión
-              o desarrollo.
-            </p>
-
-            <a class="separador02__enlace" href="#contacto">
-              Hablemos de tu proyecto
-              <span aria-hidden="true">↗</span>
-            </a>
-
-          </div>
+          `).join('')}
 
         </div>
 
-        <!-- =========================================
-             MOBILE - ACORDEON
-        ========================================= -->
+        <!-- CELULAR -->
 
         <div class="separador02__acordeon">
 
-          <details class="separador02__detalle">
+          ${especialidades.map(item => `
 
-            <summary class="separador02__pregunta">
-              Comprar
-              <span class="separador02__simbolo" aria-hidden="true"></span>
-            </summary>
+            <details class="separador02__detalle">
 
-            <div class="separador02__respuesta">
+              <summary class="separador02__pregunta">
 
-              <p>
-                Te ayudamos a identificar propiedades
-                que respondan a tus necesidades,
-                considerando su ubicación, potencial
-                y valor a largo plazo.
-              </p>
+                ${item.nombre}
 
-              <a class="separador02__enlace" href="#contacto">
-                Hablemos de tu proyecto
-                <span aria-hidden="true">↗</span>
-              </a>
+                <span
+                  class="separador02__simbolo"
+                  aria-hidden="true"
+                ></span>
 
-            </div>
+              </summary>
 
-          </details>
+              <div class="separador02__respuesta">
 
-          <details class="separador02__detalle">
+                <p>
+                  ${item.descripcion}
+                </p>
 
-            <summary class="separador02__pregunta">
-              Invertir
-              <span class="separador02__simbolo" aria-hidden="true"></span>
-            </summary>
+                <a
+                  class="separador02__enlace"
+                  href="#contacto"
+                >
+                  Hablemos de tu proyecto
+                  <span aria-hidden="true">↗</span>
+                </a>
 
-            <div class="separador02__respuesta">
+              </div>
 
-              <p>
-                Analizamos oportunidades inmobiliarias
-                considerando su viabilidad, potencial
-                de crecimiento y objetivos de inversión.
-              </p>
+            </details>
 
-              <a class="separador02__enlace" href="#contacto">
-                Hablemos de tu proyecto
-                <span aria-hidden="true">↗</span>
-              </a>
-
-            </div>
-
-          </details>
-
-          <details class="separador02__detalle">
-
-            <summary class="separador02__pregunta">
-              Desarrollar
-              <span class="separador02__simbolo" aria-hidden="true"></span>
-            </summary>
-
-            <div class="separador02__respuesta">
-
-              <p>
-                Evaluamos terrenos y proyectos para
-                identificar su mejor aprovechamiento,
-                integrando perspectivas comerciales,
-                arquitectónicas y técnicas.
-              </p>
-
-              <a class="separador02__enlace" href="#contacto">
-                Hablemos de tu proyecto
-                <span aria-hidden="true">↗</span>
-              </a>
-
-            </div>
-
-          </details>
-
-          <details class="separador02__detalle">
-
-            <summary class="separador02__pregunta">
-              Tengo una propiedad
-              <span class="separador02__simbolo" aria-hidden="true"></span>
-            </summary>
-
-            <div class="separador02__respuesta">
-
-              <p>
-                Estudiamos el potencial de tu inmueble
-                para identificar alternativas de
-                comercialización, inversión
-                o desarrollo.
-              </p>
-
-              <a class="separador02__enlace" href="#contacto">
-                Hablemos de tu proyecto
-                <span aria-hidden="true">↗</span>
-              </a>
-
-            </div>
-
-          </details>
+          `).join('')}
 
         </div>
 
