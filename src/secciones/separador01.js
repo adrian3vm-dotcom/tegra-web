@@ -1,4 +1,3 @@
-
 export const separador01 = () => {
   return `
 
@@ -9,9 +8,9 @@ export const separador01 = () => {
         <div class="separador01__texto">
 
           <h2>
-            Toda gran inversión comienza con
+            Visión inmobiliaria.
             <br>
-            una buena decisión.
+            Criterio técnico.
           </h2>
 
         </div>
@@ -20,17 +19,17 @@ export const separador01 = () => {
 
           <div class="separador01__item">
             <strong>360°</strong>
-            <span>VISIÓN INMOBILIARIA INTEGRAL</span>
+            <span>Análisis integral</span>
           </div>
 
           <div class="separador01__item">
             <strong>4</strong>
-            <span>ÁREAS DE ESPECIALIDAD</span>
+            <span>Especialidades</span>
           </div>
 
           <div class="separador01__item">
             <strong>+20</strong>
-            <span>AÑOS DE RESPALDO</span>
+            <span>Años de respaldo</span>
           </div>
 
         </div>

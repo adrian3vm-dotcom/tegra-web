@@ -24,8 +24,8 @@ export const metodoTegra = () => {
           </h2>
 
           <p>
-            La ubicación correcta comienza
-            con una estrategia.
+            De la búsqueda de una ubicación
+            a una decisión fundamentada.
           </p>
 
           <div class="metodo-tegra__pasos">
@@ -34,7 +34,7 @@ export const metodoTegra = () => {
 
               <span class="notranslate" translate="no">T</span>
 
-              <p>Trazamos tus objetivos</p>
+              <p>Trazamos los objetivos</p>
 
             </div>
 
@@ -42,7 +42,7 @@ export const metodoTegra = () => {
 
               <span class="notranslate" translate="no">E</span>
 
-              <p>Evaluamos el entorno</p>
+              <p>Evaluamos el mercado y el entorno</p>
 
             </div>
 
@@ -50,7 +50,7 @@ export const metodoTegra = () => {
 
               <span class="notranslate" translate="no">G</span>
 
-              <p>Gestionamos alternativas</p>
+              <p>Generamos alternativas de ubicación</p>
 
             </div>
 
@@ -58,7 +58,7 @@ export const metodoTegra = () => {
 
               <span class="notranslate" translate="no">R</span>
 
-              <p>Revisamos la viabilidad</p>
+              <p>Revisamos la viabilidad del proyecto</p>
 
             </div>
 
@@ -66,7 +66,7 @@ export const metodoTegra = () => {
 
               <span class="notranslate" translate="no">A</span>
 
-              <p>Acompañamos tu decisión</p>
+              <p>Acompañamos la toma de decisiones</p>
 
             </div>
 
