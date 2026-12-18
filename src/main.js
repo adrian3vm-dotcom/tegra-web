@@ -3,7 +3,7 @@
    EMAILJS
 ========================================= */
 
-import emailjs from '@emailjs/browser'
+
 
 const EMAILJS_SERVICE_ID = 'service_ll3aahc'
 
@@ -423,6 +423,8 @@ if (formularioTegra) {
     }
 
     try {
+
+      const { default: emailjs } = await import('@emailjs/browser')
 
       await emailjs.send(
         EMAILJS_SERVICE_ID,
