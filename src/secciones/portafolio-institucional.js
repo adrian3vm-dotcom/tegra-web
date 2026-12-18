@@ -62,7 +62,7 @@ export const portafolioInstitucional = () => {
 
           <a
             class="portafolio-institucional__boton"
-            href="/portafolio-tegra.pdf"
+            href="/portafolio.html"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Ver portafolio institucional de TEGRA"

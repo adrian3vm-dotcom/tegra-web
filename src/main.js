@@ -3,8 +3,6 @@
    EMAILJS
 ========================================= */
 
-
-
 const EMAILJS_SERVICE_ID = 'service_ll3aahc'
 
 const EMAILJS_TEMPLATE_ID = 'template_z3a2crc'
@@ -87,21 +85,43 @@ document.querySelector('#app').innerHTML = `
 ========================================= */
 
 const header = document.querySelector('.encabezado')
+
+const heroSection = document.querySelector('.hero')
+
 const metodo = document.querySelector('#metodo')
+
 const separador03Section = document.querySelector('#separador03')
+
 const logo = document.querySelector('.encabezado__logo img')
 
-let logoActual = 'negro'
+let logoActual = null
+
 let cambioLogoTimeout = null
 
 function cambiarLogo(nuevoLogo, tipo) {
 
   if (!logo || logoActual === tipo) return
 
+  /* CARGA INICIAL SIN PARPADEO */
+
+  if (logoActual === null) {
+
+    logoActual = tipo
+
+    logo.src = nuevoLogo
+
+    logo.style.opacity = '1'
+
+    return
+
+  }
+
   logoActual = tipo
 
   if (cambioLogoTimeout) {
+
     clearTimeout(cambioLogoTimeout)
+
   }
 
   logo.style.opacity = '0'
@@ -109,6 +129,7 @@ function cambiarLogo(nuevoLogo, tipo) {
   cambioLogoTimeout = setTimeout(() => {
 
     logo.src = nuevoLogo
+
     logo.style.opacity = '1'
 
     cambioLogoTimeout = null
@@ -116,6 +137,10 @@ function cambiarLogo(nuevoLogo, tipo) {
   }, 180)
 
 }
+
+/* =========================================
+   DETECTAR SECCION ACTUAL
+========================================= */
 
 function estaEnSeccion(seccion) {
 
@@ -130,16 +155,28 @@ function estaEnSeccion(seccion) {
 
 }
 
+/* =========================================
+   ACTUALIZAR COLOR DEL ENCABEZADO
+========================================= */
+
 function actualizarHeader() {
 
   if (!header || !logo) return
 
-  const dentroDeMetodo = estaEnSeccion(metodo)
+  const dentroDeHero =
+    estaEnSeccion(heroSection)
+
+  const dentroDeMetodo =
+    estaEnSeccion(metodo)
 
   const dentroDeSeparador03 =
     estaEnSeccion(separador03Section)
 
-  if (dentroDeMetodo || dentroDeSeparador03) {
+  if (
+    dentroDeHero ||
+    dentroDeMetodo ||
+    dentroDeSeparador03
+  ) {
 
     header.classList.add('encabezado--blanco')
 
@@ -159,6 +196,11 @@ window.addEventListener(
   'scroll',
   actualizarHeader,
   { passive: true }
+)
+
+window.addEventListener(
+  'resize',
+  actualizarHeader
 )
 
 actualizarHeader()
@@ -238,12 +280,15 @@ document.addEventListener('click', (e) => {
     const simbolo = document.createElement('span')
 
     simbolo.textContent = '+'
+
     simbolo.setAttribute('aria-hidden', 'true')
 
     encabezadoDropdown.appendChild(simbolo)
 
     if (campoOculto) {
+
       campoOculto.value = valor
+
     }
 
     dropdown.classList.remove('activo')
@@ -254,6 +299,7 @@ document.addEventListener('click', (e) => {
     )
 
     return
+
   }
 
   const encabezadoDropdown =
@@ -277,7 +323,9 @@ document.addEventListener('click', (e) => {
           item.querySelector('.dropdown__header')
 
         if (boton) {
+
           boton.setAttribute('aria-expanded', 'false')
+
         }
 
       })
@@ -294,6 +342,7 @@ document.addEventListener('click', (e) => {
     }
 
     return
+
   }
 
   if (!e.target.closest('.dropdown')) {
@@ -308,7 +357,9 @@ document.addEventListener('click', (e) => {
           dropdown.querySelector('.dropdown__header')
 
         if (boton) {
+
           boton.setAttribute('aria-expanded', 'false')
+
         }
 
       })
@@ -335,7 +386,9 @@ document.addEventListener('keydown', (e) => {
         dropdown.querySelector('.dropdown__header')
 
       if (boton) {
+
         boton.setAttribute('aria-expanded', 'false')
+
       }
 
     })
@@ -373,11 +426,14 @@ if (formularioTegra) {
     ) {
 
       if (estado) {
+
         estado.textContent =
           'El formulario aún está en configuración. Intenta más tarde.'
+
       }
 
       return
+
     }
 
     /* VALIDACION DEL FORMULARIO */
@@ -387,12 +443,19 @@ if (formularioTegra) {
     const datos = new FormData(formularioTegra)
 
     const parametros = {
+
       objetivo: String(datos.get('objetivo') || '').trim(),
+
       ubicacion: String(datos.get('ubicacion') || '').trim(),
+
       mensaje: String(datos.get('mensaje') || '').trim(),
+
       nombre: String(datos.get('nombre') || '').trim(),
+
       telefono: String(datos.get('telefono') || '').trim(),
+
       email: String(datos.get('email') || '').trim()
+
     }
 
     if (
@@ -404,11 +467,14 @@ if (formularioTegra) {
     ) {
 
       if (estado) {
+
         estado.textContent =
           'Completa los campos obligatorios.'
+
       }
 
       return
+
     }
 
     /* BLOQUEAR ENVIOS DUPLICADOS */
@@ -416,13 +482,18 @@ if (formularioTegra) {
     enviando = true
 
     botonEnviar.disabled = true
+
     botonEnviar.textContent = 'Enviando...'
 
     if (estado) {
+
       estado.textContent = ''
+
     }
 
     try {
+
+      /* CARGA DIFERIDA DE EMAILJS */
 
       const { default: emailjs } = await import('@emailjs/browser')
 
@@ -466,16 +537,22 @@ if (formularioTegra) {
           const simbolo = document.createElement('span')
 
           simbolo.textContent = '+'
+
           simbolo.setAttribute('aria-hidden', 'true')
 
           encabezado.appendChild(simbolo)
 
-          encabezado.setAttribute('aria-expanded', 'false')
+          encabezado.setAttribute(
+            'aria-expanded',
+            'false'
+          )
 
         }
 
         if (campoOculto) {
+
           campoOculto.value = 'Invertir'
+
         }
 
         dropdown.classList.remove('activo')
@@ -498,6 +575,7 @@ if (formularioTegra) {
       enviando = false
 
       botonEnviar.disabled = false
+
       botonEnviar.textContent = 'Enviar información'
 
     }
