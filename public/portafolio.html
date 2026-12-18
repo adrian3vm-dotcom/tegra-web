@@ -1,69 +1,55 @@
 
 <!DOCTYPE html>
-<html lang="es-MX">
-
+<html lang="es">
 <head>
+  <meta charset="UTF-8" />
 
-    <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+  <title>Portafolio Institucional | TEGRA</title>
 
-    <!-- FAVICON TEGRA -->
+  <link rel="icon" type="image/png"
+        href="/favicontegra.png" />
 
-    <link
-        rel="icon"
-        type="image/png"
-        href="/favicontegra.png"
-    >
+  <meta name="theme-color" content="#111111" />
 
-    <!-- IDENTIDAD -->
+  <script>
+    const esMovil =
+      /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' &&
+       navigator.maxTouchPoints > 1);
 
-    <title>Portafolio Institucional | TEGRA</title>
+    if (esMovil) {
+      window.location.replace('./portafolio-tegra.pdf');
+    }
+  </script>
 
-    <meta
-        name="theme-color"
-        content="#111111"
-    >
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #262626;
+    }
 
-    <!-- ESTILOS DEL VISOR -->
-
-    <style>
-
-        html, body {
-            margin: 0;
-            padding: 0;
-
-            width: 100%;
-            height: 100%;
-
-            overflow: hidden;
-
-            background: #262626;
-        }
-
-        iframe {
-            display: block;
-
-            width: 100%;
-            height: 100%;
-
-            border: none;
-        }
-
-    </style>
-
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
 </head>
 
 <body>
 
-    <iframe
-        src="./portafolio-tegra.pdf"
-        title="Portafolio Institucional TEGRA">
-    </iframe>
+  <iframe
+    src="./portafolio-tegra.pdf"
+    title="Portafolio Institucional TEGRA"
+  ></iframe>
 
 </body>
-
 </html>
