@@ -2,6 +2,16 @@
 import nombreTegra from '../assets/logos/nombretegra.png'
 
 export const portafolioInstitucional = () => {
+
+  const esMovil =
+    /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' &&
+     navigator.maxTouchPoints > 1);
+
+  const rutaPortafolio = esMovil
+    ? '/portafolio-tegra.pdf'
+    : '/portafolio.html';
+
   return `
 
     <section
@@ -62,7 +72,7 @@ export const portafolioInstitucional = () => {
 
           <a
             class="portafolio-institucional__boton"
-            href="/portafolio.html"
+            href="${rutaPortafolio}"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Ver portafolio institucional de TEGRA"
