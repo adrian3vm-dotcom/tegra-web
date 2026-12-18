@@ -30,7 +30,24 @@ export const hero = () => {
           href="#contacto"
         >
           Cuéntanos sobre tu proyecto
-          <span aria-hidden="true">↗</span>
+
+          <svg
+            class="hero__flecha"
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M5 19L19 5M5 5H19V19"/>
+          </svg>
+
         </a>
 
       </div>
